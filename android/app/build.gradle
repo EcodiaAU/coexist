@@ -33,7 +33,10 @@ android {
         // Record what is LIVE here and bump from it; this file is also the OTA
         // floor guard's "repo is the ceiling of what can be live" input
         // (scripts/ship-web-ota.sh), so the next OTA must be above 2.3.64.
-        versionCode 72
+        // 73 / 2.3.64 (2026-12-09) is 72's tree plus a themed-icon monochrome
+        // layer only (Tate iMessage #5551); versionName is left at 2.3.64 so the
+        // production channel (2.3.66) keeps serving it exactly as it serves 72.
+        versionCode 73
         versionName "2.3.64"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
